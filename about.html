@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-container": "#8592b2",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#0c1b35",
+                        "surface-bright": "#f9f9ff",
+                        "surface-container-highest": "#d7e2ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "secondary-container": "#fd761a",
+                        "primary-container": "#1d2b45",
+                        "surface": "#f9f9ff",
+                        "on-tertiary-container": "#2ba296",
+                        "surface-container-high": "#e0e8ff",
+                        "primary-fixed-dim": "#b9c7e8",
+                        "on-tertiary-fixed": "#00201d",
+                        "surface-dim": "#ccdafc",
+                        "surface-container-low": "#f1f3ff",
+                        "on-surface-variant": "#44474d",
+                        "tertiary": "#001a17",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "background": "#f9f9ff",
+                        "primary-fixed": "#d7e2ff",
+                        "secondary-fixed": "#ffdbca",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#783200",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#22304b",
+                        "tertiary-fixed-dim": "#6bd8cb",
+                        "on-secondary-container": "#5c2400",
+                        "surface-tint": "#515e7b",
+                        "secondary": "#9d4300",
+                        "on-tertiary-fixed-variant": "#005049",
+                        "tertiary-fixed": "#89f5e7",
+                        "outline-variant": "#c5c6ce",
+                        "outline": "#75777e",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#394762",
+                        "on-secondary-fixed": "#341100",
+                        "surface-container": "#e8edff",
+                        "on-background": "#0c1b35",
+                        "inverse-primary": "#b9c7e8",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d7e2ff",
+                        "primary": "#07162f",
+                        "tertiary-container": "#00312c",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#ffb690",
+                        "on-primary-fixed": "#0c1b35"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .editorial-asymmetry {
+            clip-path: polygon(0 0, 100% 5%, 100% 100%, 0 95%);
+        }
+
+        .glass-nav {
+            background-color: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-nav shadow-sm shadow-slate-900/5">
+        <div class="flex justify-between items-center h-20 px-8 max-w-7xl mx-auto">
+            <div class="text-2xl font-extrabold text-primary tracking-tighter font-headline">
+                UnifiedMentor
+            </div>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="text-slate-500 font-medium hover:text-secondary transition-colors duration-300 font-headline"
+                    href="#">Home</a>
+                <a class="text-primary relative font-headline after:content-[''] after:absolute after:-bottom-2 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-secondary after:rounded-full"
+                    href="#">About Us</a>
+                <a class="text-slate-500 font-medium hover:text-secondary transition-colors duration-300 font-headline"
+                    href="#">Contact</a>
+            </div>
+            <div class="flex items-center gap-6">
+                <button
+                    class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">search</button>
+                <button
+                    class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-headline font-bold text-sm hover:opacity-90 active:scale-95 transition-all">Subscribe</button>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section: Editorial Impact -->
+    <header class="pt-40 pb-20 px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+            <div class="lg:col-span-8">
+                <span
+                    class="inline-block px-4 py-1 mb-6 bg-secondary-container text-on-secondary-container text-xs font-bold tracking-widest uppercase rounded-sm">Our
+                    Philosophy</span>
+                <h1
+                    class="text-6xl md:text-8xl font-headline font-extrabold text-primary tracking-tighter leading-[0.9] mb-8">
+                    Architecting the future of mentorship.
+                </h1>
+            </div>
+            <div class="lg:col-span-4 pb-4">
+                <p class="text-lg text-on-surface-variant leading-relaxed">
+                    We don't just share knowledge; we design the frameworks that empower the next generation of
+                    intellectual leaders.
+                </p>
+            </div>
+        </div>
+        <div class="mt-16 relative aspect-[21/9] overflow-hidden rounded-xl">
+            <img alt="Modern architectural office space with clean lines and natural light"
+                class="w-full h-full object-cover"
+                data-alt="Interior of a minimalist, high-end office with floor-to-ceiling windows, sculptural furniture, and a sophisticated atmosphere at midday"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcnv_MrDXLXDwhIhIYkuASWkHpmWR4r197whbmGJm20x2c6eVOdgSIYXIk-wycz-L40xztamy16BAnzpSWp69Gv8YP70VpCMCOK92vRug4nDJjjt2C-1iCbYwKhs4zgsE3ueJX2BfhRZQb97BluQDYY73wo7ZAcW2TUbwZ9e4q-2EarrdS6asWrxtI9GfdRxppS05Iw1k5kqNHZzYHt7-hulRVNtoFTX_na6_Aj2wOgyS0RWlLLNuhnMkMNCL8i3uYosTry_2EnDY" />
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+        </div>
+    </header>
+    <!-- Mission & Story: Tonal Layering -->
+    <section class="bg-surface-container-low py-24 px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-20">
+            <div class="space-y-8">
+                <h2 class="text-4xl font-headline font-bold text-primary">The Genesis of UnifiedMentor</h2>
+                <div class="space-y-6 text-on-surface-variant text-lg leading-relaxed">
+                    <p>
+                        Born from a collective of industry architects, UnifiedMentor emerged as a response to the
+                        fragmented landscape of professional development. We believed that mentorship deserved a
+                        dedicated space that felt as premium as the expertise being shared.
+                    </p>
+                    <p>
+                        Our mission is to bridge the gap between abstract theory and actionable excellence. By curating
+                        insights from the world's most disciplined minds, we provide a blueprint for personal and
+                        professional evolution.
+                    </p>
+                </div>
+            </div>
+            <div class="relative flex items-center justify-center">
+                <div class="absolute -top-10 -left-10 w-48 h-48 bg-secondary-container/20 rounded-full blur-3xl"></div>
+                <div class="bg-surface-container-lowest p-12 rounded-xl shadow-sm relative z-10">
+                    <span class="material-symbols-outlined text-6xl text-secondary mb-6"
+                        data-icon="architecture">architecture</span>
+                    <blockquote class="text-2xl font-headline font-medium italic text-primary leading-tight">
+                        "Knowledge is the raw material; mentorship is the structure that gives it purpose and strength."
+                    </blockquote>
+                    <div class="mt-6 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden bg-surface-dim">
+                            <img alt="Founder portrait" class="w-full h-full object-cover"
+                                data-alt="Close-up portrait of a professional man in a dark turtleneck looking thoughtfully into the distance with soft bokeh background"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9KpLZTZMAA8dYpdkQ3CPhcRQ_7tqf3EYEUQDp6jLQAIAzVXQJ1SeHNQFVLGB7lcGWKaPU_SJNER536TttkXbHDdb53WBUxJUcT5vaCZcD2YQGq45JFOdkRm-Va7AkbEr0PHUzNPuuhnhyzM6cXNR2MaJ1c_jzvKOZVy0HyGWKWeEwdeoaFU_lh_MzuwERqr_INobqyptyJ1z1cZ-aDNTx4aenBwQ3HQPyB0rUn7hd_ZQL9QyNIo3gP3tGtXTOE2USt0nBe9JG5jc" />
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary">Julian Thorne</p>
+                            <p class="text-sm text-on-surface-variant">Chief Architectural Mentor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="blog.html" class="text-gray-500 hover:text-blue-700">Blog</a>
+      <a href="home.html" class="text-gray-500 hover:text-blue-700">Home</a>
+      <a href="contact.html" class="text-gray-500 hover:text-blue-700">Contact</a>
+    <!-- Meet the Mentors: Bento/Asymmetric Grid -->
+    <section class="py-24 px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-headline font-extrabold text-primary mb-4 tracking-tight">Meet our Mentors</h2>
+            <p class="text-on-surface-variant max-w-2xl mx-auto">The minds behind the architecture. Our editorial team
+                comprises practitioners who have built legacies.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Mentor 1 -->
+            <div
+                class="group bg-surface-container-lowest rounded-xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-primary/5">
+                <div class="relative mb-6">
+                    <div class="aspect-square overflow-hidden rounded-lg">
+                        <img alt="Mentor portrait"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                            data-alt="Professional woman with short dark hair in a white blazer, standing in a bright studio setting with a confident smile"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGPrZ7U3I9pNuDZckPBgKgIs-3CM3hZjOvImq1wQdk-rSJSXzfQfpe3phvqo3B8zcgirflCe5h-G6u1wk0h7bC05vV2Yc1Ql0mtkpdyN6wlRPcteY62Nzk2pD7wVG4CrY02cmelrSv3aj9O-HGFZyuy72TmvW24eJOcJjtvsI75PufIhvmqQNoiSNCNXSyF7j9Sxs28FIilJThmXjWdyIGuVGI6IagAF1sT39zhYUFFYuB_7icpMpxPWIzkYvGV3acdkFYpPyI69c" />
+                    </div>
+                    <span
+                        class="absolute -top-3 -left-3 bg-tertiary-container text-tertiary-fixed px-3 py-1 text-xs font-bold rounded-sm uppercase tracking-tighter">Strategic
+                        Design</span>
+                </div>
+                <h3 class="text-2xl font-headline font-bold text-primary mb-1">Elena Vance</h3>
+                <p class="text-on-surface-variant text-sm mb-4">Director of Global Innovation</p>
+                <p class="text-on-surface-variant leading-relaxed text-sm mb-6">Expert in scaling design systems and
+                    fostering collaborative ecosystems within Fortune 500 companies.</p>
+                <div class="flex gap-4">
+                    <span
+                        class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-70 transition-opacity">alternate_email</span>
+                    <span
+                        class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-70 transition-opacity">share</span>
+                </div>
+            </div>
+            <!-- Mentor 2 (Featured/Larger) -->
+            <div
+                class="group md:col-span-1 bg-primary text-on-primary rounded-xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-primary/20">
+                <div class="relative mb-6">
+                    <div class="aspect-square overflow-hidden rounded-lg">
+                        <img alt="Mentor portrait"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105"
+                            data-alt="Distinguished man with graying beard in a tailored charcoal suit, sophisticated lighting highlighting facial features"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq7KsIVxQpzv88Y7a_CIaobpYAwh8ZwhIBro5sIRGmILlCzklNrDDGLKPQb52YgNKntzSEpooc5svsnc8yGLrmc02MI2-HPR8zLD2weJdpP_51-FRGoKaQSMRuBsksTFkdKmInvk8uAELK94M7fWEySYdn52kmeNZlYTiGbollv89PNgO2Zhn1Nv85KS-3B0lA3eVlBt3AoQA7hQS1brwFIWVbZ2EJiyGEM_cToHoMK_jNiVjZBCx7WqobflEyefuEkWb1j_MoyBo" />
+                    </div>
+                    <span
+                        class="absolute -top-3 -left-3 bg-secondary text-on-secondary px-3 py-1 text-xs font-bold rounded-sm uppercase tracking-tighter">Chief
+                        Editor</span>
+                </div>
+                <h3 class="text-2xl font-headline font-bold text-white mb-1">Marcus Sterling</h3>
+                <p class="text-on-primary-container text-sm mb-4">Master of Executive Presence</p>
+                <p class="text-on-primary-container leading-relaxed text-sm mb-6">Decades of experience in high-stakes
+                    negotiations and narrative architectural design for world leaders.</p>
+                <div class="flex gap-4">
+                    <span
+                        class="material-symbols-outlined text-secondary-fixed-dim cursor-pointer hover:opacity-70 transition-opacity">alternate_email</span>
+                    <span
+                        class="material-symbols-outlined text-secondary-fixed-dim cursor-pointer hover:opacity-70 transition-opacity">share</span>
+                </div>
+            </div>
+            <!-- Mentor 3 -->
+            <div
+                class="group bg-surface-container-lowest rounded-xl p-8 transition-all duration-300 hover:shadow-xl hover:shadow-primary/5">
+                <div class="relative mb-6">
+                    <div class="aspect-square overflow-hidden rounded-lg">
+                        <img alt="Mentor portrait"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                            data-alt="Young professional woman with curly hair wearing glasses and a denim shirt, warm natural sunlight in a home office"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIYsQcpt5WPMqht_9BSEY1rXhiwwLNbd9lTuV6Z9dx6zhZ513v4i1Z7odBJ-Yn7raeC8x702lkavjHGu_456VMlQvat439KQv_md5OZfBPLgSrJHcicR7xykVDbCwUFz63JEhTCaYK5Xa1OgUgt_d76vKiEDxZ2ctndgiV6mtd43OZk9ZsDakO-v8QHtOd93OhCZNSIe1cjF7DQJd96MQyUee0_ka86i7JUzsJe2FOTxh1DNBjDiH6JlXDhIsRT964RPG0AdhFz2M" />
+                    </div>
+                    <span
+                        class="absolute -top-3 -left-3 bg-tertiary-container text-tertiary-fixed px-3 py-1 text-xs font-bold rounded-sm uppercase tracking-tighter">Digital
+                        Growth</span>
+                </div>
+                <h3 class="text-2xl font-headline font-bold text-primary mb-1">Sarah Chen</h3>
+                <p class="text-on-surface-variant text-sm mb-4">Architecture of Influence</p>
+                <p class="text-on-surface-variant leading-relaxed text-sm mb-6">Specializing in the intersection of
+                    digital humanism and community-driven brand development.</p>
+                <div class="flex gap-4">
+                    <span
+                        class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-70 transition-opacity">alternate_email</span>
+                    <span
+                        class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-70 transition-opacity">share</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Call to Action -->
+    <section class="max-w-5xl mx-auto my-24 px-8">
+        <div class="relative bg-surface-container-high rounded-3xl p-16 overflow-hidden text-center">
+            <div
+                class="absolute top-0 right-0 w-64 h-64 bg-secondary-fixed-dim/20 rounded-full blur-[100px] -mr-32 -mt-32">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 w-64 h-64 bg-primary-fixed-dim/20 rounded-full blur-[100px] -ml-32 -mb-32">
+            </div>
+            <h2 class="text-4xl font-headline font-extrabold text-primary mb-6 relative z-10">Join the collective.</h2>
+            <p class="text-on-surface-variant text-lg mb-10 max-w-xl mx-auto relative z-10">
+                Subscribe to receive our weekly architectural digests on leadership, design, and professional evolution.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 relative z-10">
+                <input
+                    class="px-6 py-4 rounded-full border-none bg-surface-container-lowest text-primary w-full max-w-xs focus:ring-2 focus:ring-secondary transition-all"
+                    placeholder="Enter your email address" type="email" />
+                <button
+                    class="bg-primary text-on-primary px-10 py-4 rounded-full font-headline font-bold hover:opacity-90 active:scale-95 transition-all">Join
+                    Now</button>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="w-full py-16 px-8 mt-20 bg-slate-50 border-t border-slate-200/50">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-6">
+                <div class="text-xl font-bold text-slate-900 font-headline">UnifiedMentor</div>
+                <p class="font-body text-sm leading-relaxed text-slate-500 max-w-sm">
+                    © 2024 UnifiedMentor. Architecting the future of mentorship.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="flex flex-col gap-3">
+                    <a class="text-slate-500 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all duration-200"
+                        href="#">Privacy Policy</a>
+                    <a class="text-slate-500 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all duration-200"
+                        href="#">Terms of Service</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <a class="text-slate-500 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all duration-200"
+                        href="#">Careers</a>
+                    <a class="text-slate-500 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all duration-200"
+                        href="#">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
